@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Leaf, Menu, X } from "lucide-react";
+import logo from "@/assets/agri_logo.png";
 import { useEffect, useState } from "react";
 
 import { Button } from "@/components/ui/button";
@@ -28,12 +29,14 @@ export function Navbar() {
     >
       <nav className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:h-20 lg:px-8">
         <Link to="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
-          <span className="gradient-primary flex size-9 items-center justify-center rounded-xl text-primary-foreground">
+          {/* <span className="gradient-primary flex size-9 items-center justify-center rounded-xl text-primary-foreground">
             <Leaf className="size-5" />
           </span>
           <span className="font-display text-lg font-extrabold tracking-tight text-ink">
             AgriVitro
-          </span>
+          </span> */}
+          <img src={logo} alt="AgriVitro Logo" className="h-10 w-auto" /> 
+          
         </Link>
 
         <div className="hidden items-center gap-1 lg:flex">

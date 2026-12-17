@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Leaf, Linkedin, Mail, MapPin, Twitter } from "lucide-react";
+import logo from "@/assets/agri_logo.png";
 
 const footerLinks = [
   { label: "Technology", to: "/technology" },
@@ -17,10 +18,7 @@ export function Footer() {
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
         <div>
           <div className="flex items-center gap-2">
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary-foreground/12 text-primary-foreground">
-              <Leaf className="size-5" />
-            </span>
-            <span className="font-display text-lg font-extrabold">AgriVitro</span>
+              <img src={logo} alt="AgriVitro Logo" className="h-10 w-auto" /> 
           </div>
           <p className="mt-3 max-w-sm text-sm text-primary-foreground/75">
             Smart Greenhouses. Smarter Agriculture.
